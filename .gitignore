@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+
+# Datasets
+data/
+cifar-10-batches-py/
+
+# Model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# IDE folders
+.vscode/
+.idea/
