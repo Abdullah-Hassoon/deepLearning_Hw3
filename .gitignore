@@ -14,6 +14,7 @@ cifar-10-batches-py/
 *.pth
 *.pt
 *.ckpt
+*.png
 
 # IDE folders
 .vscode/
